@@ -1,6 +1,6 @@
 # Minimal Viable Product List
 
-## Below is the projected timelines and features that will be created for NetflixClone
+### Below is the projected timelines and features that will be created for NetflixClone
 
 1. Hosting on Heroku (10/01/2019)
 2. New account creation, login, and guest/demo login (10/02/2019, 2 days)
