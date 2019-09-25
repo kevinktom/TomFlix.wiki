@@ -1,4 +1,4 @@
-Welcome to the NetflixClone wiki!
+Welcome to the TomFlix wiki!
 
 # Netflix Design Documents
 -Insert Netflix Link-
