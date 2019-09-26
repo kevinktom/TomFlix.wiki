@@ -1,0 +1,25 @@
+# Backend Routes
+
+## HTML
+* GET / StaticPagesController#root - Initial Page Rendered Onmount
+
+## API Endpoints
+
+### ****users
+* POST /api/users - Sign Up
+
+### ****session
+* POST /api/session - Log In
+* DELETE /api/session - Log Out
+
+### ****videos
+* GET /api/videos - Home Page with all videos
+* GET /api/videos/:id - Video Player
+
+### ****genres
+* GET /api/genres/:id - Videos that fall under one genre
+
+### ****my_lists
+* GET /api/mylist/:user_id- Personal List of videos
+* POST /api/mylist/:user_id/:id - Adds video to mylist
+* DELETE /api/mylist/user_id/:id - Deletes video off mylist
