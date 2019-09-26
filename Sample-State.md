@@ -1,20 +1,21 @@
-{
+```{
   entities: {
     users: {
       1: {
         id: 1,
         email: "ReedHastings@netflix.com",
-        authorId: 11,
       },
       2: {
         id: 2,
         email: "RandyFreer@hulu.com",
-        authorId: 25,
       },
       3: {
         id: 3,
         email: "kingjames23@gmail.com",
-        authorId: 11,
+      }
+      4: {
+        id: 4,
+        email: "kevinktom@gmail.com",
       }
     },
     videos: {
@@ -22,30 +23,28 @@
         id: 1,
         title: "Inception",
         description: "A group of thieves attempt to steal information by entering dreams of dreams of their targets",
-        description: "",
-description: "",
-description: "",
-description: "",
+        year: "2010",
+        genre: "Action",
       },
       2: {
         id: 2,
         title: "How I Met Your Mother",
-        authoredChirpIds: [2],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
-      }
-    },
-    chirpLikes: {
-      10: {
-        likerId: 11,
-        chirpId: 1,
+        description: "A NYC man shares a nine season long story to his kids on how he met their mother",
+        year: "2005",
+        genre: "Sitcom",
       },
-      11: {
-        likerId: 25,
-        chirpId: 1,
+    genres: {
+      1: {
+        id: 1,
+        genre: "Sitcom",
       },
-      12: {
-        likerId: 25,
-        chirpId: 3,
+      2: {
+        id: 2,
+        genre: "Action",
+      },
+      3: {
+        id: 3,
+        genre: "Comedy",
       },
     }
   },
@@ -53,8 +52,9 @@ description: "",
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    email: ["Please enter a valid email."],
+    phone: ["Please enter a valid phone number."],
+    password: ["Your password must contain between 4 and 60 characters."],
   },
-  session: { currentUserId: 25 }
-}
+  session: { currentUserId: 1 }
+}```
