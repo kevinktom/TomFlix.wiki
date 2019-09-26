@@ -13,8 +13,8 @@
 * DELETE /api/session - Log Out
 
 ### **videos**
-* GET /api/videos - Home Page with all videos
-* GET /api/videos/:id - Video Player
+* GET /api/browse - Home Page with all videos
+* GET /api/browse/watch/:id - Video Player
 
 ### **genres**
 * GET /api/genres/:id - Videos that fall under one genre
