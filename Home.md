@@ -5,3 +5,4 @@ Welcome to the TomFlix wiki!
 
 * [MVP List](https://github.com/kevinktom/TomFlix/wiki/MVP-List)
 * [Schema](https://github.com/kevinktom/TomFlix/wiki/Schema)
+* [Sample State](https://github.com/kevinktom/TomFlix/wiki/Sample-State)
