@@ -53,7 +53,6 @@
   },
   errors: {
     email: ["Please enter a valid email."],
-    phone: ["Please enter a valid phone number."],
     password: ["Your password must contain between 4 and 60 characters."],
   },
   session: { currentUserId: 1 }
