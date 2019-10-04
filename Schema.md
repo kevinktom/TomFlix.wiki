@@ -31,8 +31,7 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| video_id    | integer   | not null, indexed     |
-| genre_id    | integer   | not null, indexed     |
+| genre       | string    | not null, indexed     |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 * index on video_id and genre_id
@@ -42,7 +41,8 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| genre       | string    | not null, indexed     |
+| video_id    | integer   | not null, indexed     |
+| genre_id    | integer   | not null, indexed     |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 * index on genre
