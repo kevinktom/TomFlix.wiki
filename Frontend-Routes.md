@@ -18,8 +18,8 @@
 * * * Video Index
 * * * * Video Genres
 * * * * * Videos
-* /browse/watch/:id
+* /watch/:id
 * * Video Player
-* /search
+* /search?q=[query_string]
 * * Video Index
 * * * Video
