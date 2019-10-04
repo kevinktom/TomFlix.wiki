@@ -17,9 +17,12 @@
 * GET /api/browse/watch/:id - Video Player
 
 ### **genres**
-* GET /api/genres/:id - Videos that fall under one genre
+* GET /api/genres/ - All Genres and all associated video_ids for each genre
 
 ### **my_lists**
 * GET /api/mylist/:user_id- Personal List of videos
-* POST /api/mylist/:user_id/:id - Adds video to mylist
-* DELETE /api/mylist/user_id/:id - Deletes video off mylist
+* POST /api/mylist/:user_id/- Adds video to mylist (Using current_user)
+* DELETE /api/mylist/user_id/ - Deletes video off mylist (Using current_user)
+
+### **search**
+* GET /api/search/ - Searches for videos based on a filter
