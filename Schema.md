@@ -13,18 +13,32 @@
 * index on session_token, unique: true
 
 ### **videos**
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | not null, primary key |
+| title          | string    | not null, indexed     |
+| description    | text      | not null              |
+| year           | integer   | not null              |
+| maturity_rating| string    | not null              |
+| runtime        | string    | not null              |
+| video_type     | string    | not null              |
+| created_at     | datetime  | not null              |
+| updated_at     | datetime  | not null              |
+* index on title
+* video_type default can be "Movie"
+
+### **genres**
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| title       | string    | not null, indexed     |
-| description | text      | not null              |
-| year        | integer   | not null              |
-| genre       | string    | not null              |
+| video_id    | integer   | not null, indexed     |
+| genre_id    | integer   | not null, indexed     |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
-* index on title
+* index on video_id and genre_id
+* Joins Table
 
-### **genres**
+### **video_genres**
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
