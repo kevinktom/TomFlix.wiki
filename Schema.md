@@ -34,8 +34,7 @@
 | genre       | string    | not null, indexed     |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
-* index on video_id and genre_id
-* Joins Table
+* index on genre
 
 ### **video_genres**
 | column name | data type | details               |
@@ -45,7 +44,8 @@
 | genre_id    | integer   | not null, indexed     |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
-* index on genre
+* index on video_id and genre_id
+* Joins Table
 
 ### **my_lists**
 | column name | data type | details                   |
